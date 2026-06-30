@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Manager Pro</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <header>
+        <h1><i class="fa-solid fa-list-check"></i> Professional Todo Application</h1>
+        <p>Plan. Organize. Complete your daily tasks efficiently.</p>
+    </header>
+
+    <div class="search-box">
+        <input type="text" id="searchTask" placeholder="Search Task...">
+        
+        <button id ="searchBtn">
+            <i class="fa-solid
+            fa-magnifying-glass"></i>
+        </button>
+        <button id="themeBtn">
+            <i class="fa-solid fa-moon"></i>
+        </button>
+    </div>
+
+    <div class="task-form">
+
+        <input
+        type="text"
+        id="taskInput"
+        placeholder="Enter Task">
+
+        <input
+        type="date"
+        id="taskDate">
+
+        <select id="priority">
+
+            <option value="High">High</option>
+
+            <option value="Medium">
+            Medium
+            </option>
+
+            <option value="Low">
+            Low
+            </option>
+
+        </select>
+
+        <button id="addTask">
+            <i class="fa-solid fa-plus"></i>
+            Add
+        </button>
+
+    </div>
+
+    <div class="filter-buttons">
+
+        <button id="allBtn">All</button>
+
+        <button id="pendingBtn">
+        Pending
+        </button>
+
+        <button id="completedBtn">
+        Completed
+        </button>
+
+    </div>
+
+
+    <div class="progress-section">
+
+        <h3>Progress</h3>
+
+        <div class="progress-bar">
+
+            <div id="progress"></div>
+
+        </div>
+
+    </div>
+
+    <!-- NEW SECTION -->
+    <h2 class="section-title">📋 Today's Tasks</h2>
+
+<div id="emptyMessage" class="empty-message">
+    <h3>📋 No tasks available.</h3>
+    <p>Add your first task to get started!</p>
+</div>
+
+<ul id="taskList"></ul>
+    <!-- END -->
+
+    <div class="stats">
+
+        <div>
+            <h2 id="totalTask">0</h2>
+            <p>Total</p>
+        </div>
+
+        <div>
+            <h2 id="completedTask">0</h2>
+            <p>Completed</p>
+        </div>
+
+        <div>
+            <h2 id="pendingTask">0</h2>
+            <p>Pending</p>
+        </div>
+
+    </div>
+
+    <button id="clearCompleted">
+        <i class="fa-solid fa-trash"></i>
+        Clear Completed
+    </button>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>Built with using HTML • CSS • JavaScript</p>
+    </footer>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
